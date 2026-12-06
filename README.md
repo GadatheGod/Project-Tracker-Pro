@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/banner.svg" alt="Project Tracker Pro — a card traveling across kanban columns with a filling progress bar" width="100%"/>
+</div>
+
 # Project Tracker Pro
 
 A comprehensive desktop project management application built with Python and Tkinter. Designed for freelancers and small teams to track projects, tasks, finances, and more.
